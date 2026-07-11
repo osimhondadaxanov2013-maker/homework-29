@@ -19,7 +19,7 @@ async function getProducts() {
     productContainer.innerHTML = "";
 
     data.forEach((pro, index) => {
-      const realId = pro.id; // Orqa fondagi o'sha g'alati ID ("GPAAPLOFaPk")
+      const realId = pro.id; 
       const displayId = index + 1;
       const proData = JSON.stringify(pro).replace(/"/g, "&quot;");
 

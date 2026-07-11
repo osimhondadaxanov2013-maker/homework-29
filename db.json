@@ -34,17 +34,6 @@
       "sharh": 2161
     },
     {
-      "id": "4",
-      "title": "Ayollar uchun dezodorant sprey Nivea Pearl Beauty, marvarid ekstrakti bilan, 150 ml",
-      "img": "./assets/t_product_540_high (1).webp",
-      "price": 34990,
-      "oldPrice": 43990,
-      "forMonth": 2748,
-      "star": 4.9,
-      "whenItComes": "Ertaga",
-      "sharh": 3250
-    },
-    {
       "id": "5",
       "title": "Ayollar uchun dezodorant sprey Nivea Pearl Beauty, marvarid ekstrakti bilan, 150 ml",
       "img": "./assets/t_product_540_high (1).webp",
@@ -117,6 +106,15 @@
       "oldPrice": "23",
       "sharh": 0,
       "whenItComes": "Ertaga"
+    },
+    {
+      "img": "https://images.uzum.uz/ct6p7hui4n3ehka1pph0/t_product_540_high.jpg",
+      "title": "Osimxon",
+      "star": "5",
+      "price": "99999",
+      "forMonth": "78",
+      "oldPrice": "8888",
+      "id": "XVkUMI4_UCw"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
