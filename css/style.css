@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+.container {
+  width: 100%;
+  max-width: 1540px;
+  margin: 0 auto;
+  padding: 20px 93px;
+}
+.box {
+  width: 100%;
+  height: 550px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+form {
+  width: 500px;
+  height: 450px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  padding: 20px;
+}
+form h1 {
+  font-size: 35px;
+  color: #442808;
+  font-family: cursive;
+  text-align: center;
+  margin-bottom: 20px;
+}
+.display {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+#desProduct {
+  padding: 10px 75px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  color: #000;
+}
+#price {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  text-indent: 20px;
+  color: #000;
+}
+#star {
+  padding: 10px 75px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  color: #000;
+}
+#forMonth {
+  flex: 1;
+  padding: 10px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  text-indent: 20px;
+  color: #000;
+}
+#oldPrice {
+  padding: 10px 30px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+#img {
+  padding: 10px 42px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+#delivery {
+  padding: 10px 158px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  margin-bottom: 50px;
+}
+form button {
+  width: 100%;
+  height: 50px;
+  border-radius: 5px;
+  border: 3px solid #ccc;
+  background-color: dodgerblue;
+  color: bisque;
+}
+#pros {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 20px;
+}
+.pro__box {
+  height: 660px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+.pro__price {
+  font-size: 18px;
+  margin-left: 10px;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+.pro__old--price {
+  text-decoration: line-through;
+  margin-left: 10px;
+}
+.pro__for--month {
+  width: 110px;
+  background-color: yellow;
+  margin-left: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  margin-bottom: 5px;
+}
+.pro__title {
+  font-weight: 500;
+  font-size: 18px;
+  margin-left: 10px;
+}
+.pro__star {
+  margin-left: 10px;
+}
+.span {
+  color: #ccc;
+}
+.btn {
+  padding: 10px 95px;
+  background-color: blueviolet;
+  border: none;
+  border-radius: 6px;
+  margin-left: 10px;
+  color: #fff;
+  margin: 5px;
+}
+.btn2 {
+  padding: 10px 113px;
+  background-color: blueviolet;
+  border: none;
+  border-radius: 6px;
+  margin-left: 10px;
+  color: #fff;
+  margin: 5px;
+}
+.btn3 {
+  padding: 10px 106px;
+  background-color: blueviolet;
+  border: none;
+  border-radius: 6px;
+  margin-left: 10px;
+  color: #fff;
+  margin: 5px;
+}

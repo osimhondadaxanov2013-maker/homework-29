@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Homework</title>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="box">
+        <form onsubmit="handleFormSubmit(event)">
+          <h1>Add or edit Products</h1>
+          <div class="display">
+            <input
+              type="text"
+              placeholder="Description of Product"
+              id="desProduct"
+            />
+            <input type="number" placeholder="Price" id="price" />
+          </div>
+          <input type="number" placeholder="Old Price" id="oldPrice" />
+          <input type="url" placeholder="Url of img" id="img" />
+          <div class="display">
+            <input
+              type="number"
+              placeholder="Price for a month"
+              id="forMonth"
+            />
+            <input type="number" placeholder="How many stars ⭐" id="star" />
+          </div>
+          <input type="text" placeholder="When delivery comes" id="delivery" />
+          <button type="submit" id="submitBtn">Add or Edit Product</button>
+        </form>
+      </div>
+      <div id="pros"></div>
+    </div>
+
+    <script src="./js/app.js"></script>
+  </body>
+</html>
